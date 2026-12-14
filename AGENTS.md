@@ -28,3 +28,10 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Barberly architecture
+- Keep the supported TanStack Start file router; do not replace it with an alternate framework.
+- The public landing page owns sample barber data; no custom tables in the initial milestone.
+- Account metadata only controls coming-soon presentation, never privileged authorization.
+- Keep signed-in pages under the client-only `_authenticated` layout; validate users before rendering and send signed-out visitors to `/login`.
+- Use PascalCase for standalone React components and semantic styling tokens from styles.css.
